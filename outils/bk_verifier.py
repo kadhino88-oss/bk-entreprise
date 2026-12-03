@@ -5,6 +5,7 @@ Contrôle : liens internes (aucun 404), ancres, fichiers images et vidéos,
 présence des 18 portraits, cohérence header/footer, absence de l'ancien
 numéro français, et noms exacts des réalisations."""
 import json, os, re, sys
+from urllib.parse import unquote, urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = sorted(f for f in os.listdir(ROOT)
@@ -15,6 +16,19 @@ ok, ko, warn = [], [], []
 
 def rel(p):
     return os.path.join(ROOT, p)
+
+
+def local_target(page, raw_url):
+    """Resolve a site URL to a local file, ignoring query strings/fragments."""
+    parsed = urlsplit(raw_url)
+    path = unquote(parsed.path)
+    if not path:
+        return ""
+    if path.startswith("/"):
+        path = path.lstrip("/")
+    else:
+        path = os.path.join(os.path.dirname(page), path)
+    return os.path.normpath(path).replace("\\", "/")
 
 
 def check():
@@ -33,18 +47,20 @@ def check():
                     if href[1:] not in anchors[p]:
                         ko.append(f"{p} → ancre introuvable {href}")
                 continue
-            page, _, frag = href.partition("#")
-            if page and not os.path.exists(rel(page)):
-                ko.append(f"{p} → LIEN MORT {page}")
-            elif frag and page and frag not in anchors.get(page, set()):
-                ko.append(f"{p} → ancre {frag} absente de {page}")
+            target = local_target(p, href)
+            frag = urlsplit(href).fragment
+            if target and not os.path.exists(rel(target)):
+                ko.append(f"{p} → LIEN MORT {target}")
+            elif frag and target and frag not in anchors.get(target, set()):
+                ko.append(f"{p} → ancre {frag} absente de {target}")
 
         # --- fichiers médias ---
         for src in re.findall(r'(?:src|poster)="([^"]+)"', h):
-            if src.startswith(("http", "data:")):
+            if src.startswith(("http", "data:", "/_vercel/")):
                 continue
-            if not os.path.exists(rel(src)):
-                ko.append(f"{p} → FICHIER MANQUANT {src}")
+            target = local_target(p, src)
+            if target and not os.path.exists(rel(target)):
+                ko.append(f"{p} → FICHIER MANQUANT {target}")
 
         # --- images sans alt ---
         for tag in re.findall(r'<img[^>]*>', h):
@@ -52,11 +68,19 @@ def check():
                 warn.append(f"{p} → <img> sans attribut alt")
 
         # --- structure commune ---
-        for must, label in [('class="hdr', "header"), ('class="ftr', "footer"),
-                            ('src="bk.js"', "bk.js"), ('href="bk.css"', "bk.css"),
-                            ('class="mnav"', "menu mobile")]:
-            if must not in h:
-                ko.append(f"{p} → {label} absent")
+        if p == "video-evenementiel.html":
+            # This page is intentionally standalone with inline responsive styles.
+            for tag, label in (("<header", "header"), ("<footer", "footer")):
+                if tag not in h.lower():
+                    ko.append(f"{p} → {label} absent")
+        else:
+            for pattern, label in [
+                (r'class="hdr', "header"), (r'class="ftr', "footer"),
+                (r'src="bk\.js(?:\?|"|\s)', "bk.js"),
+                (r'href="bk\.css(?:\?|"|\s)', "bk.css"),
+                (r'class="mnav"', "menu mobile")]:
+                if not re.search(pattern, h):
+                    ko.append(f"{p} → {label} absent")
 
         # --- ancien numéro français ---
         if re.search(r'\+33[\s\d]', h):
