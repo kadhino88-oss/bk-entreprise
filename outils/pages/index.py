@@ -5,7 +5,7 @@ from bk_build import CTA_FINAL, realisations_diversifiees, media_class, grands_p
 
 PAGE  = "index.html"
 TITLE = "BK Entreprise | Site web & visibilité locale à Genève"
-DESC = "BK Entreprise à Genève : sites web, SEO local et automatisation IA. Offres dès 790 CHF et diagnostic gratuit de 15 minutes."
+DESC = "Sites web, applications, SEO et automatisation IA à Genève. BK Entreprise accompagne les PME à distance partout en Suisse et en France. Offres dès 790 CHF."
 OG    = "images/project5.jpg"
 LIGHT_HEADER = False   # le hero vidéo est sombre : navigation en blanc
 
@@ -51,7 +51,7 @@ def body():
     <span class="eyebrow rv">BK Entreprise · Genève</span>
     <h1 class="h-xl hero__title rv rv-d1">Soyez visible. Inspirez confiance. <span class="it">Transformez vos visiteurs en clients.</span></h1>
     <p class="hero__sub rv rv-d2">
-      Un site web professionnel et une présence locale cohérente pour les commerces, indépendants et PME de Genève et de France voisine. Un parcours clair qui facilite les appels et les demandes de devis.
+      Sites web, applications et automatisations IA pour les indépendants et PME. Basée à Genève, BK Entreprise accompagne ses clients à distance partout en Suisse et en France, avec des rendez-vous sur place à Genève et alentours.
     </p>
     <div class="hero__cta rv rv-d3">
       <a class="btn btn--gold" href="contact.html?prestation=Diagnostic%20gratuit#formulaire">Demander mon diagnostic gratuit <span class="arr">↗</span></a>

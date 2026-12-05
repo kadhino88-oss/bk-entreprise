@@ -289,23 +289,29 @@ def grand_projet_card(gp, i):
     grande et plus écrite qu'une carte de réalisation graphique, pensée pour
     convaincre un recruteur/client sérieux, pas juste illustrer."""
     tags = "".join(f'<span class="tag">{t}</span>' for t in gp.get("tags", []))
+    media_type = gp.get("media_type", "brand")
+    status = gp.get("status", "")
+    status_tone = "live" if status in {"En exploitation", "Boutique en ligne", "Démo consultable"} else "progress"
+    status_html = f'<span class="gp__status gp__status--{status_tone}">{status}</span>' if status else ""
+    layout = "gp__card--wide" if i in (0, 3) else "gp__card--narrow" if i in (1, 2) else "gp__card--standard"
     if gp.get("lien"):
-        cta = f'<div class="gp__cta"><a class="btn btn--ghost" href="{gp["lien"]}" target="_blank" rel="noopener">Voir le site <span class="arr">↗</span></a></div>'
-    elif gp.get("lien_label"):
-        cta = f'<div class="gp__cta"><span class="tag" style="opacity:.6;">{gp["lien_label"]}</span></div>'
+        label = gp.get("lien_label", "Voir le projet")
+        external = "" if gp.get("lien_interne") else ' target="_blank" rel="noopener"'
+        arrow = "" if gp.get("lien_interne") else ' <span class="arr" aria-hidden="true">↗</span>'
+        cta = f'          <div class="gp__cta"><a class="btn btn--ghost" href="{gp["lien"]}"{external}>{label}{arrow}</a></div>'
     else:
         cta = ""
     return f"""
-      <div class="gp__card rv rv-d{(i % 3) + 1}">
-        <div class="gp__media"><img src="{gp['img']}" alt="{gp['titre']} — {gp['role']}" loading="lazy"></div>
+      <article class="gp__card {layout} rv rv-d{(i % 3) + 1}">
+        <div class="gp__media gp__media--{media_type}"><img src="{gp['img']}" alt="{gp['titre']} — {gp['role']}" loading="lazy"></div>
         <div class="gp__body">
-          <div class="gp__role">{gp['role']}</div>
+          <div class="gp__topline"><span class="gp__role">{gp['role']}</span>{status_html}</div>
           <h3 class="gp__t">{gp['titre']}</h3>
           <p class="gp__d">{gp['description']}</p>
           <div class="gp__tags">{tags}</div>
-          {cta}
+{cta}
         </div>
-      </div>"""
+      </article>"""
 
 
 # Réalisations dont le visuel est un logo, un écusson, une affiche ou tout visuel avec du

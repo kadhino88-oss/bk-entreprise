@@ -32,50 +32,72 @@
     {
       "titre": "BK-AI-WORKERS",
       "role": "Conception et développement complet",
+      "project_type": "digital",
+      "media_type": "screen",
+      "status": "En exploitation",
       "description": "Plateforme SaaS de travail IA : 17 Workers spécialisés orchestrés par Chloé, missions confiées en langage naturel et exécutées via de vrais connecteurs (Slack, Trello, Gmail, HubSpot...). Comptes clients isolés, facturation Stripe réelle, abonnements en self-service. En exploitation active.",
       "tags": ["Python", "PowerShell", "IA (Claude)", "Stripe", "Multi-tenant"],
       "lien": "https://bk-ai-workers.com",
-      "img": "images/logo.png"
+      "lien_label": "Voir la plateforme",
+      "img": "images/case-bk-ai-workers.png"
     },
     {
       "titre": "Afro Eat",
       "role": "Développement application mobile",
+      "project_type": "digital",
+      "media_type": "screen",
+      "status": "En cours de finalisation",
       "description": "Application mobile autour de la cuisine africaine, développée en React Native (Expo/TypeScript) : navigation native, interface complète. Projet en cours de finalisation.",
       "tags": ["React Native", "Expo", "TypeScript"],
       "lien": null,
-      "lien_label": "En cours de finalisation",
       "img": "images/project-afroeat.png"
     },
     {
       "titre": "Trésors By Ninel",
       "role": "Conception et développement e-commerce",
+      "project_type": "digital",
+      "media_type": "brand",
+      "status": "Boutique en ligne",
       "description": "Boutique en ligne de cosmétiques marocains naturels (rituels hammam, argan, savon noir...) : catalogue produit, panier et paiement, livraison internationale. Boutique active, ventes réelles en cours.",
       "tags": ["Shopify", "E-commerce", "Identité de marque"],
       "lien": "https://tresorsbyninel.com",
-      "img": "images/project-tresorsbyninel.jpg"
+      "lien_label": "Voir la boutique",
+      "img": "images/case-tresors-shop.png"
     },
     {
       "titre": "Galerie Photo de Mariage — Kader &amp; Mariame",
       "role": "Conception et développement complet",
+      "project_type": "digital",
+      "media_type": "screen",
+      "status": "Démo consultable",
       "description": "Site événementiel interactif où les invités déposent leurs photos et consultent une galerie partagée en temps réel. Développé en Next.js, déployé sur Vercel. Le même principe peut être décliné pour tout type d'événement (anniversaire, baptême, entreprise).",
       "tags": ["Next.js", "Vercel", "Galerie photo partagée"],
       "lien": "https://galerie-mariage-kader-mariame-v2.vercel.app/",
-      "img": "images/project-galerie-mariage.png"
+      "lien_label": "Ouvrir la démo",
+      "img": "images/case-galerie-mariage.png"
     },
     {
       "titre": "Market Les Saveurs d’Afrik",
       "role": "Site web, identité de marque & réseaux sociaux",
+      "project_type": "brand",
+      "media_type": "brand",
       "description": "Conception du site web, de l'identité visuelle complète (logo, déclinaisons) et gestion des réseaux sociaux pour Market Les Saveurs d'Afrik, épicerie spécialisée dans les produits africains.",
       "tags": ["Site web", "Logo", "Réseaux sociaux", "Community management"],
-      "lien": null,
+      "lien": "portfolio.html#creations",
+      "lien_interne": true,
+      "lien_label": "Voir les créations",
       "img": "images/project25.jpg"
     },
     {
       "titre": "Restaurant Le Baron",
       "role": "Site web, identité de marque & réseaux sociaux",
+      "project_type": "brand",
+      "media_type": "brand",
       "description": "Conception du site web, de l'identité visuelle (logo noir et or), des supports imprimés (cartes boissons et repas) et gestion des réseaux sociaux du Restaurant Le Baron.",
       "tags": ["Site web", "Logo", "Réseaux sociaux", "Community management"],
-      "lien": null,
+      "lien": "portfolio.html#creations",
+      "lien_interne": true,
+      "lien_label": "Voir les créations",
       "img": "images/project19.jpg"
     }
   ],
