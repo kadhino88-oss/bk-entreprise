@@ -41,7 +41,7 @@ def body():
     </div>
     <div class="cards">
       <a class="card rv" href="portfolio.html"><div class="card__i">◈</div><div class="card__t">Les réalisations</div>
-        <p class="card__d">Plus de 1000 créations graphiques et 100+ sites réalisés dans le monde.</p>
+        <p class="card__d">Découvrez une sélection de projets web, d’applications et de créations visuelles réalisés par BK Entreprise.</p>
         <span class="link-arrow" style="margin-top:16px;">Voir ↗</span></a>
       <a class="card rv rv-d1" href="portfolio.html#grands-projets"><div class="card__i">◆</div><div class="card__t">Les grands projets</div>
         <p class="card__d">BK-AI-WORKERS, une plateforme SaaS complète en exploitation active — et d'autres sites marchands réels.</p>

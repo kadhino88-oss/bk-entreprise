@@ -221,9 +221,8 @@ def body():
           Depuis, ce sont des identités de marque complètes — logos, chartes, supports imprimés —,
           des sites vitrines et des boutiques en ligne, des campagnes et de la gestion de réseaux
           sociaux. Des épiceries, des restaurants, des marques de beauté, des salons, des clubs
-          sportifs et des associations. Des projets web, visuels et supports de communication web réalisés à ce jour, pour des clients un peu partout dans le monde — une sélection
-          <a href="portfolio.html" style="color:var(--gold-strong);font-weight:600;">est présentée
-          sur ce site</a>, chacune sous son vrai nom.
+          sportifs et des associations. Une sélection de projets web, visuels et supports de communication
+          est présentée dans le <a href="portfolio.html" style="color:var(--gold-strong);font-weight:600;">portfolio</a>.
         </p>
         <p class="lead" style="margin-top:14px;color:var(--tx-inv-muted);">
           Sur chaque projet, je prends la relation client de bout en bout : analyse du besoin,
