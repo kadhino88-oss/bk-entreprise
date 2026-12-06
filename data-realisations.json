@@ -42,13 +42,48 @@
       "img": "images/case-bk-ai-workers.png"
     },
     {
+      "titre": "BK Security",
+      "role": "Conception d’une plateforme de supervision cybersécurité",
+      "project_type": "digital",
+      "media_type": "brand",
+      "status": "En cours de développement",
+      "description": "Plateforme desktop qui rassemble les événements de sécurité, corrèle les signaux, organise les incidents et prépare des réponses contrôlées. Le produit comprend un tableau de bord et un parcours de détection; la capture réseau et les actions de réponse restent explicitement encadrées.",
+      "tags": ["Python", "Electron", "SOC", "Détection &amp; corrélation"],
+      "lien": "https://github.com/kadhino88-oss/bk-security",
+      "lien_label": "Découvrir le projet",
+      "img": "images/logo-bk-security.svg"
+    },
+    {
+      "titre": "NOAH — Assistant vocal local",
+      "role": "Conception d’un assistant personnel vocal",
+      "project_type": "digital",
+      "media_type": "brand",
+      "status": "En cours de développement",
+      "description": "Assistant vocal en français conçu pour piloter des tâches depuis un PC : outils de travail, navigateur, création de documents et domotique. L’architecture distingue les actions locales des services connectés et prévoit des permissions graduées pour les actions sensibles.",
+      "tags": ["Python", "Assistant vocal", "Automatisation", "Windows"],
+      "lien": null,
+      "img": "images/project-noah.png"
+    },
+    {
+      "titre": "SWELTR",
+      "role": "Conception et développement d’une boutique saisonnière",
+      "project_type": "digital",
+      "media_type": "brand",
+      "status": "En cours de développement",
+      "description": "Boutique de confort saisonnier conçue pour présenter une collection de produits d’hiver. Le parcours e-commerce et les intégrations de paiement et de traitement des commandes sont en préparation; le site présenté est un aperçu du projet.",
+      "tags": ["Next.js", "TypeScript", "Stripe", "E-commerce"],
+      "lien": "https://sweltr-store-five.vercel.app/",
+      "lien_label": "Voir l’aperçu",
+      "img": "images/project-sweltr.svg"
+    },
+    {
       "titre": "Afro Eat",
-      "role": "Développement application mobile",
+      "role": "Conception et développement d’une application mobile",
       "project_type": "digital",
       "media_type": "brand",
       "status": "En cours de finalisation",
-      "description": "Application mobile autour de la cuisine africaine, développée en React Native (Expo/TypeScript) : navigation native, interface complète. Projet en cours de finalisation.",
-      "tags": ["React Native", "Expo", "TypeScript"],
+      "description": "Application de livraison dédiée aux commerces africains. Elle est conçue pour aider les clients à découvrir les commerces proches, parcourir leurs offres, commander et suivre une livraison, avec des parcours prévus pour commerçants et livreurs.",
+      "tags": ["Livraison", "Commerces africains", "React Native", "Expo"],
       "lien": null,
       "img": "images/project-afroeat.png"
     },

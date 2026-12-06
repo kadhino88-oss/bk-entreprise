@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-labelledby="title desc">
+  <title id="title">BK Security</title>
+  <desc id="desc">Logo BK Security : bouclier de cybersécurité avec tracés de circuit, accompagné du nom BK Security.</desc>
+  <defs>
+    <linearGradient id="shield" x1="24" y1="20" x2="184" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4C76E"/>
+      <stop offset=".48" stop-color="#56D8E8"/>
+      <stop offset="1" stop-color="#3177B8"/>
+    </linearGradient>
+    <linearGradient id="check" x1="55" y1="133" x2="160" y2="83" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4C76E"/>
+      <stop offset="1" stop-color="#56D8E8"/>
+    </linearGradient>
+  </defs>
+  <path d="M108 18 190 48v53c0 48-33 80-82 101-49-21-82-53-82-101V48l82-30Z" fill="#111A28" stroke="url(#shield)" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M108 39 170 61v40c0 36-22 61-62 80-40-19-62-44-62-80V61l62-22Z" fill="none" stroke="#8DA4B8" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M69 102h20l12-19 17 42 13-23h17" fill="none" stroke="#DDE8F2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M67 148h26l14 15 21-27 15 12h21" fill="none" stroke="url(#check)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="69" cy="102" r="5" fill="#F4C76E"/><circle cx="168" cy="102" r="5" fill="#56D8E8"/>
+  <text x="224" y="115" fill="#142235" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-4">BK</text>
+  <text x="225" y="169" fill="#243A50" font-family="Inter, Arial, sans-serif" font-size="37" font-weight="700" letter-spacing="8">SECURITY</text>
+  <path d="M225 188h340" stroke="#56D8E8" stroke-width="3" stroke-linecap="round"/>
+</svg>
