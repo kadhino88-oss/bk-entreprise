@@ -471,8 +471,6 @@
     $$('[data-subject-chips] .chip').forEach(function(chip) {
       if (chip.textContent.trim() === selected) chip.click();
     });
-    var chosen = $('#pack-demande');
-    if (chosen) chosen.value = selected;
   }
 
   /* ---------- INIT ---------- */
