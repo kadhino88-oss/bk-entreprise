@@ -10,7 +10,7 @@ OG    = "images/project5.jpg"
 LIGHT_HEADER = False   # le hero vidéo est sombre : navigation en blanc
 
 EXPERTISES = [
- ("01", "Web &amp; Digital", "Sites vitrines, boutiques en ligne et interfaces conçus pour présenter votre activité avec clarté.", "services-it.html"),
+ ("01", "Création de site web", "Landing page, site vitrine ou boutique en ligne pour présenter votre activité et recevoir des demandes.", "creation-site-web-geneve.html"),
  ("02", "Design &amp; Identité", "Logos, chartes, affiches, menus et supports imprimés — une image cohérente et reconnaissable.", "expertises.html#design"),
  ("03", "Communication &amp; Réseaux", "Contenus, campagnes et gestion des réseaux, pensés autour de votre univers et de votre audience.", "expertises.html#communication"),
  ("04", "IT &amp; Technologie", "Hébergement, maintenance, sécurité et outils du quotidien : ce qui fait tenir un projet dans la durée.", "services-it.html#it"),

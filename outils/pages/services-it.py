@@ -3,9 +3,9 @@
 from bk_build import page_hero, CTA_FINAL
 
 PAGE  = "services-it.html"
-TITLE = "Création site web Genève — IT & Digital | BK Entreprise"
-DESC  = ("Création de site web à Genève, développement, maintenance, infrastructure, sécurité, "
-         "agents IA pour PME et automatisation : la partie technique de vos projets, prise en charge par BK Entreprise.")
+TITLE = "Services IT, web et IA pour PME à Genève | BK Entreprise"
+DESC  = ("Services numériques à Genève : automatisation IA, intégrations, maintenance et accompagnement digital pour PME. "
+         "Création de sites web à distance en Suisse et en France.")
 OG    = "images/project6.jpg"
 
 CREATION = [
