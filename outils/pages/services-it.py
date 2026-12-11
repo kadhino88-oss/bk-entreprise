@@ -56,7 +56,7 @@ def body():
               "automatisation : tout ce qui fait qu'un projet digital fonctionne — et continue de fonctionner."),
         cta1=("contact.html", "Parler de mon projet"),
         cta2=("#creation", "Voir les prestations ↓"),
-    ) + f"""
+    ) + f"""<section class="sec sec--sand sec--tight" aria-label="Offres de création de site web et automatisation"><div class="wrap"><div class="pstrip"><div class="pstrip__i"><span class="pstrip__n">START · Landing page</span><span class="pstrip__p"><span class="price price--sm"><span data-price="790">790 CHF</span><span class="price__u"></span></span></span></div><div class="pstrip__i"><span class="pstrip__n">BUSINESS · Jusqu’à 5 pages</span><span class="pstrip__p"><span class="price price--sm"><span data-price="1490">1 490 CHF</span><span class="price__u"></span></span></span></div><div class="pstrip__i"><span class="pstrip__n">E-COMMERCE · Boutique</span><span class="pstrip__p"><span class="price price--sm"><span data-price="2490">2 490 CHF</span><span class="price__u"></span></span></span></div><div class="pstrip__i"><span class="pstrip__n">AI AUTOMATION · Processus</span><span class="price price--sm"><span data-price="990">990 CHF</span><span class="price__u"></span></span></div></div><p class="pstrip__more"><a class="link-arrow" href="tarifs.html">Voir les détails et les accompagnements mensuels</a><span>Le périmètre et les frais externes sont précisés au devis.</span></p></div></section>
 <!-- ===== CRÉATION WEB ===== -->
 <section class="sec sec--cream" id="creation">
   <div class="halo halo--gold" style="width:540px;height:540px;top:-190px;right:-160px;"></div>
