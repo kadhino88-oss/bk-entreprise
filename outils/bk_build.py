@@ -14,7 +14,7 @@ import json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 NAV = [
-    ("index.html",       "Accueil"),
+    ("/",                "Accueil"),
     ("bk-clients-plus.html", "BK CLIENTS+"),
     ("expertises.html",  "Expertises"),
     ("portfolio.html",   "Réalisations"),
@@ -27,7 +27,7 @@ NAV = [
     ("contact.html",     "Contact"),
 ]
 # Navigation visible en haut (Accueil = logo, Contact = bouton)
-NAV_TOP = [n for n in NAV if n[0] not in ("index.html", "contact.html", "profil.html")]
+NAV_TOP = [n for n in NAV if n[0] not in ("/", "contact.html", "profil.html")]
 
 
 NOINDEX = {"merci.html"}   # pages de confirmation : utiles au visiteur, pas à Google
@@ -95,17 +95,17 @@ def header(page, light=True):
     cls = "hdr hdr--light" if light else "hdr"
     cur = ' aria-current="page"'
     links = "".join(
-        '\n      <a href="%s"%s>%s</a>' % (h, cur if h == page else "", t)
+        '\n      <a href="%s"%s>%s</a>' % (h, cur if h == page or (page == "index.html" and h == "/") else "", t)
         for h, t in NAV_TOP
     )
     mob = "".join(
-        '\n  <a href="%s"%s>%s <span>%02d</span></a>' % (h, cur if h == page else "", t, i)
+        '\n  <a href="%s"%s>%s <span>%02d</span></a>' % (h, cur if h == page or (page == "index.html" and h == "/") else "", t, i)
         for i, (h, t) in enumerate(NAV, 1)
     )
     return f"""<!-- ===== HEADER COMMUN ===== -->
 <header class="{cls}">
   <div class="wrap hdr__in">
-    <a class="hdr__logo" href="index.html"><img src="images/logo.png" alt="BK Entreprise"></a>
+    <a class="hdr__logo" href="/"><img src="images/logo.png" alt="BK Entreprise"></a>
     <nav class="hdr__nav" aria-label="Navigation principale">{links}
     </nav>
     <a class="btn btn--gold hdr__cta" href="bk-clients-plus.html">BK CLIENTS+ <span class="arr">↗</span></a>
@@ -181,7 +181,7 @@ FOOTER = """</main>
           <li><a href="profil.html">À propos</a></li>
           <li><a href="conseil.html">Conseil</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="index.html">Accueil</a></li>
+          <li><a href="/">Accueil</a></li>
         </ul>
       </div>
     </div>

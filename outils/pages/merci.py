@@ -24,7 +24,7 @@ def body():
       à l'adresse que vous avez indiquée.
     </p>
     <div class="rv rv-d4" style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:40px;">
-      <a class="btn btn--gold" href="index.html">Retour à l'accueil <span class="arr">↗</span></a>
+      <a class="btn btn--gold" href="/">Retour à l'accueil <span class="arr">↗</span></a>
       <a class="btn btn--ghost" href="portfolio.html">Voir les réalisations</a>
     </div>
     <p class="lead rv rv-d5" style="margin:40px auto 0;font-size:14.5px;">

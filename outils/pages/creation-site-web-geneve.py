@@ -3,9 +3,9 @@
 from bk_build import page_hero
 
 PAGE = "creation-site-web-geneve.html"
-TITLE = "Création de site web à Genève pour PME | BK Entreprise"
-DESC = ("Création, refonte et boutique en ligne à Genève. Offres START 790 CHF, BUSINESS 1 490 CHF "
-        "et E-COMMERCE 2 490 CHF. Projets à distance en Suisse et en France.")
+TITLE = "Création de site web à Genève dès 790 CHF | BK Entreprise"
+DESC = ("Création ou refonte de site web à Genève : landing page dès 790 CHF, site vitrine dès 1 490 CHF, "
+        "boutique dès 2 490 CHF. Devis clair pour PME en Suisse et France.")
 OG = "images/project-tresorsbyninel.jpg"
 
 

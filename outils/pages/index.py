@@ -4,19 +4,16 @@ Volontairement sobre en images : ce n'est pas une galerie, le portfolio est là 
 from bk_build import CTA_FINAL, realisations_diversifiees, media_class, grands_projets, grand_projet_card
 
 PAGE  = "index.html"
-TITLE = "BK Entreprise | Site web & visibilité locale à Genève"
-DESC = "Sites web, applications, SEO et automatisation IA à Genève. BK Entreprise accompagne les PME à distance partout en Suisse et en France. Offres dès 790 CHF."
+TITLE = "Création de site web à Genève | SEO & IA — BK Entreprise"
+DESC = "Création et refonte de sites web à Genève dès 790 CHF. SEO local, applications et automatisation IA pour PME en Suisse et en France. Diagnostic gratuit."
 OG    = "images/project5.jpg"
 LIGHT_HEADER = False   # le hero vidéo est sombre : navigation en blanc
 
 EXPERTISES = [
  ("01", "Création de site web", "Landing page, site vitrine ou boutique en ligne pour présenter votre activité et recevoir des demandes.", "creation-site-web-geneve.html"),
- ("02", "Design &amp; Identité", "Logos, chartes, affiches, menus et supports imprimés — une image cohérente et reconnaissable.", "expertises.html#design"),
- ("03", "Communication &amp; Réseaux", "Contenus, campagnes et gestion des réseaux, pensés autour de votre univers et de votre audience.", "expertises.html#communication"),
- ("04", "IT &amp; Technologie", "Hébergement, maintenance, sécurité et outils du quotidien : ce qui fait tenir un projet dans la durée.", "services-it.html#it"),
- ("05", "IA &amp; Automatisation", "BK-AI-WORKERS : 17 Workers spécialisés qui transforment un objectif en missions exécutées.", "workers.html"),
- ("06", "Conseil &amp; Stratégie", "Diagnostic, positionnement et plan d'action pour décider avec une direction claire.", "conseil.html"),
- ("07", "Événementiel", "Affiches, univers visuel et communication pour donner à votre événement une image qui rassemble.", "evenement.html"),
+ ("02", "Référencement SEO &amp; conversion", "Audit, visibilité locale et optimisation du parcours pour aider les bons visiteurs à vous contacter.", "referencement-seo-geneve.html"),
+ ("03", "Automatisation IA", "Automatiser une tâche répétitive avec vos outils, des tests et une validation humaine définie.", "automatisation-ia-geneve.html"),
+ ("04", "Applications web &amp; mobiles", "Cadrage, prototype et développement d’outils numériques adaptés à un besoin métier réel.", "creation-application-geneve.html"),
 ]
 
 # Preuves de travail — toutes les réalisations, pour qu'on puisse défiler dans l'ensemble.
@@ -49,9 +46,9 @@ def body():
 
   <div class="wrap">
     <span class="eyebrow rv">BK Entreprise · Genève</span>
-    <h1 class="h-xl hero__title rv rv-d1">Soyez visible. Inspirez confiance. <span class="it">Transformez vos visiteurs en clients.</span></h1>
+    <h1 class="h-xl hero__title rv rv-d1">Création de sites web à Genève. <span class="it">Transformez vos visiteurs en clients.</span></h1>
     <p class="hero__sub rv rv-d2">
-      Sites web, applications et automatisations IA pour les indépendants et PME. Basée à Genève, BK Entreprise accompagne ses clients à distance partout en Suisse et en France, avec des rendez-vous sur place à Genève et alentours.
+      Création et refonte de sites web, référencement SEO, automatisation IA et applications pour indépendants et PME. Basée à Genève, BK Entreprise travaille à distance partout en Suisse et en France, avec des rendez-vous sur place à Genève et dans les villes proches.
     </p>
     <div class="hero__cta rv rv-d3">
       <a class="btn btn--gold" href="contact.html?prestation=Diagnostic%20gratuit#formulaire">Demander mon diagnostic gratuit <span class="arr">↗</span></a>
@@ -97,10 +94,11 @@ def body():
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">01 — Nos expertises</span>
-      <h2 class="h-lg">Sept métiers, <span class="it">mobilisables séparément.</span></h2>
+      <h2 class="h-lg">Quatre leviers digitaux, <span class="it">mobilisables séparément.</span></h2>
       <p class="lead">Chacun existe seul. Ensemble, ils évitent les allers-retours entre prestataires.</p>
     </div>
     <div class="xp">{xp}</div>
+    <p class="lead" style="margin-top:24px;">Besoin aussi de design, conseil, communication ou événementiel ? <a class="link-arrow" href="expertises.html">Voir toutes les expertises ↗</a></p>
   </div>
 </section>
 
