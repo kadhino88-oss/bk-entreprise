@@ -298,12 +298,6 @@
   /* ---------- 10. FORMULAIRE CONTACT — sujets cliquables ---------- */
   function contactChips() {
     var params = new URLSearchParams(location.search);
-    var selected = params.get('prestation');
-    if (selected) {
-      $$('input[type="radio"][name="sujet"]').forEach(function (radio) {
-        if (radio.value === selected) radio.checked = true;
-      });
-    }
     var campaign = ['utm_source', 'utm_medium', 'utm_campaign'].map(function (key) {
       var value = params.get(key);
       return value ? key + '=' + value.replace(/[^a-zA-Z0-9_. -]/g, '').slice(0, 80) : '';
@@ -459,7 +453,9 @@
 
   /* Pré-sélection du diagnostic ou du pack depuis les boutons du site. */
   function bkPrefillSubject() {
-    var selected = new URLSearchParams(window.location.search).get('prestation');
+    var params = new URLSearchParams(window.location.search);
+    var selected = params.get('prestation');
+    if (selected === 'BK CLIENTS+' && params.get('pack') === 'BUSINESS') selected = 'Site web';
     if (!selected) return;
     // Le formulaire actuel utilise des boutons radio, les anciennes versions des chips.
     $$('input[type="radio"][name="sujet"]').forEach(function(el) {
