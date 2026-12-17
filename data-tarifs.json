@@ -107,47 +107,6 @@
       ]
     },
     {
-      "id": "applications",
-      "titre": "Applications",
-      "intro": "Un outil métier ou une application pour un usage précis.",
-      "items": [
-        {
-          "id": "prototype",
-          "nom": "Prototype d’application",
-          "prix": 900,
-          "unite": "unique",
-          "inclus": [
-            "Cadrage du besoin",
-            "Maquettes interactives",
-            "Prototype testable"
-          ]
-        },
-        {
-          "id": "webapp",
-          "nom": "Application web sur mesure",
-          "prix": 2500,
-          "unite": "unique",
-          "inclus": [
-            "Cadrage et périmètre écrit",
-            "Développement par étapes avec validations",
-            "Mise en ligne et hébergement"
-          ]
-        },
-        {
-          "id": "mobile",
-          "nom": "Application mobile",
-          "prix": 4500,
-          "unite": "unique",
-          "inclus": [
-            "iOS et Android",
-            "Cadrage et périmètre écrit",
-            "Publication sur les stores accompagnée"
-          ],
-          "note": "Les comptes développeur Apple et Google sont facturés au coût réel."
-        }
-      ]
-    },
-    {
       "id": "visibilite",
       "titre": "Référencement SEO",
       "intro": "Être trouvé sur les recherches utiles à votre activité.",
@@ -284,36 +243,6 @@
             "Dépannage et configuration",
             "Messagerie, comptes et outils du quotidien"
           ]
-        }
-      ]
-    },
-    {
-      "id": "ia",
-      "titre": "IA et automatisation",
-      "intro": "Retirer les tâches répétitives, avec une validation humaine.",
-      "items": [
-        {
-          "id": "automatisation",
-          "nom": "Automatisation d’une tâche",
-          "prix": 490,
-          "unite": "unique",
-          "inclus": [
-            "Analyse de la tâche et des données",
-            "Mise en place et tests",
-            "Validation humaine avant mise en service"
-          ]
-        },
-        {
-          "id": "workers",
-          "nom": "BK-AI-WORKERS (plateforme distincte)",
-          "prix": null,
-          "unite": "unique",
-          "inclus": [
-            "Plateforme indépendante de BK Entreprise",
-            "Abonnements et tarifs propres, affichés sur son site"
-          ],
-          "lien": "https://bk-ai-workers.com",
-          "lien_label": "Voir les tarifs de BK-AI-WORKERS"
         }
       ]
     },

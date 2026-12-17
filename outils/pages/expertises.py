@@ -57,7 +57,7 @@ XP = [
   "visuel identifiable, avant, pendant et après.",
   ["Affiches et flyers d'événement", "Univers visuel complet", "Promotion sur les réseaux",
    "Supports sur place", "Contenus après l'événement"],
-  "images/project-galerie-mariage.png", "Galerie photo de mariage — Kader &amp; Mariame", "evenement.html", "Découvrir l'événementiel"),
+  "images/project7.jpg", "Affiche événementielle réalisée par BK Entreprise", "evenement.html", "Découvrir l'événementiel"),
 ]
 
 
