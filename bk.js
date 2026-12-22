@@ -55,6 +55,7 @@
       nav.classList.toggle('is-open', state);
       document.body.classList.toggle('no-scroll', state);
       burger.setAttribute('aria-expanded', String(state));
+      burger.setAttribute('aria-label', state ? 'Fermer le menu' : 'Ouvrir le menu');
       if (state) {
         $$('.mnav a', nav).forEach(function (a, i) {
           a.style.animationDelay = (0.05 + i * 0.045) + 's';
